@@ -4,7 +4,7 @@ This repository was primarily created to track the solutions to the exercises fo
 
 I have found this book to be the best way to learn C (which I always want to work on, but I am a Java programmer by day job), and C is in turn a great way to develop good programming skills in general. The exercises of the book go way beyond teaching C as a language; they actually teach several concepts of Computer Science. 
 
-For example, most string problems in the first chapters are stateful programs - which enable us to track state of a line/ text as we traverse it. This is a foundation for the bigger tasks involved when writing a lexer. In fact, one of the problems is to remove comments in a source code!
+For example, most string problems in the first chapters are stateful - a design that requires us to track state of a line/ text as we traverse it. This is a foundation for the bigger tasks involved when writing a lexer. In fact, one of the problems is to remove comments in a source code!
 
 Hence C is a priority for me even in 2015.
 
